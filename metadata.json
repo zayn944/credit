@@ -1,0 +1,5 @@
+{
+  "name": "credit card reconciliation ",
+  "description": "Links 'Opayo' (Sheet 1) and 'Credit Card Reconciliation' (Sheet 2) by Authcode. Extracts Amount from Opayo and Date strictly from Column D of Reconciliation.",
+  "requestFramePermissions": []
+}
